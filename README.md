@@ -92,9 +92,7 @@ Prerrequisitos
 1. Clonar el repositorio e instalar dependencias
 
 ```bash
-git clone https://github.com/marcos050506/Norte.git
-cd Norte
-npm install
+https://github.com/danielponcefaure-cell/ProyectoPodm.git
 ```
 
 2. Método A: Ejecución con Expo Go (Desarrollo rápido en Android)
