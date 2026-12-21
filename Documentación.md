@@ -1,8 +1,6 @@
-Aquí tienes el documento exactamente con la estructura y el texto tal como lo emitiste, manteniendo tus secciones, tus tablas y tus ejemplos originales:
 
 ---
-
-📘 Documentación Técnica del Proyecto #5: Asistente para Control de Calidad
+Documentación Técnica: Asistente para Control de Calidad.
 
 Universidad de Oriente
 Facultad de Ingeniería Informática, Telecomunicaciones y Biomédica
