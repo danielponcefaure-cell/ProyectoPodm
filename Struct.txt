@@ -1,0 +1,15 @@
+src/
+├── app/
+│   ├── _layout.tsx
+│   ├── index.tsx              # Pantalla principal: Lista de equipos
+│   ├── nuevo-equipo.tsx       # Formulario de entrada de equipo
+│   ├── evaluar-equipo.tsx     # Formulario de salida/evaluación
+│   └── reportes.tsx           # Dashboard de criticidad y reincidencias
+├── components/
+│   ├── EquipoCard.tsx         # Tarjeta de equipo con estado
+│   └── CriticidadBadge.tsx    # Insignia de color según criticidad
+├── lib/
+│   ├── storage.ts             # Lógica de AsyncStorage para equipos
+│   └── criticidad.ts          # Algoritmo de cálculo de criticidad
+└── types/
+    └── index.ts               # Interfaces de Equipo y Evaluación
